@@ -9,6 +9,26 @@
 - 可以作为 Windows Service 常驻后台运行
 - 每次设备重新插入后都会同步一次时间
 
+## 快速开始使用
+
+1. 下载发布包：
+   `https://github.com/liujiaqi7998/MeXkey3_time_sync/releases/download/v0.1.0/MeXkey3_time_sync.zip`
+
+2. 解压到一个非中文路径的目录。
+
+3. 使用管理员权限运行 [service_manager.bat](service_manager.bat)。
+
+4. 在菜单中依次选择：
+   `1. 注册服务`
+   `2. 启动服务`
+
+如果需要卸载：
+
+1. 在菜单中先选择 `3. 停止服务`
+
+2. 再选择 `5. 删除服务`
+
+
 ## 当前行为
 
 程序内置的目标参数如下：
@@ -114,6 +134,4 @@ service_manager.bat
 ## 注意事项
 
 - 当前代码只支持 Windows
-- USB 识别条件和 UDP 目标地址是写死在代码里的
-- 服务管理脚本依赖当前目录下的 [MeXkey3TimeSync.exe](MeXkey3TimeSync.exe)
 - 如果以后需要支持多个设备、多个目标地址，或者把配置放到文件里，可以继续扩展
